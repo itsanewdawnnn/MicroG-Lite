@@ -1,0 +1,31 @@
+*.iml
+gen/
+bin/
+build/
+.gradle/
+.idea/
+user.gradle
+local.properties
+.directory
+
+.settings
+.classpath
+.project
+.kotlin/
+
+# Local signing secrets and build artifacts (never commit)
+keystore/
+keystore.properties
+*.jks
+*.keystore
+dist/
+*.apk
+*.aab
+
+# Internal developer documentation (kept local only)
+docs/
+CLAUDE.md
+
+# OS junk
+.DS_Store
+Thumbs.db

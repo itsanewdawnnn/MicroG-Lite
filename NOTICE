@@ -1,0 +1,17 @@
+MicroG Lite
+
+MicroG Lite is an independent fork based on MicroG-RE
+(https://github.com/MorpheApp/MicroG-RE), which is based on microG GmsCore
+(https://github.com/microg/GmsCore).
+
+This product includes software derived from the microG Project,
+Copyright 2013-2025 microG Project Team, licensed under the Apache License,
+Version 2.0.
+
+It also includes software derived from MicroG-RE and its contributors,
+licensed under the Apache License, Version 2.0.
+
+See the LICENSE file and the LICENSES directory for full license texts.
+
+MicroG Lite is not affiliated with, endorsed by, or sponsored by Google,
+MorpheApp, or the microG Project.
